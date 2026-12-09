@@ -1,0 +1,59 @@
+LEDGE END-USER LICENCE AGREEMENT
+
+Copyright (c) 2026 ConviStudio. All rights reserved.
+
+Please read this agreement before installing or using Ledge. By installing or
+using Ledge you agree to it. If you do not agree, do not install or use Ledge.
+
+1. Your licence
+   ConviStudio gives you a personal, non-exclusive, non-transferable licence to
+   install and use Ledge on Windows PCs that you own or control, for personal
+   or work use. The free features may be used at no cost. A Ledge Pro licence
+   key unlocks Pro on one PC at a time.
+
+2. What you may not do
+   You may not, and may not help anyone else to:
+   a) copy, share, publish, sell, resell, rent, lend or sublicense Ledge or any
+      part of it, or offer it for download, except to keep a backup copy of
+      the installer for your own use;
+   b) modify, translate, decompile, disassemble or reverse-engineer Ledge, or
+      make works based on it, except where the law allows this despite this
+      agreement;
+   c) remove, bypass or disable the licence check, or share, sell or publish a
+      licence key;
+   d) remove or change any copyright, trademark or licence notice; or
+   e) use the name Ledge, ConviStudio or the Ledge logo to promote or sell any
+      other product or service.
+
+3. Ownership
+   Ledge is licensed to you, not sold. ConviStudio keeps all rights in Ledge,
+   including its code, design, text and images. Some parts of Ledge are made by
+   others and are used under their own licences; see the "licenses" folder next
+   to Ledge.exe.
+
+4. Your notes
+   Your notes belong to you. Ledge stores them on your PC. You are responsible
+   for keeping your own backups.
+
+5. Going online
+   Ledge goes online only to look for new versions and to check a Ledge Pro
+   licence key. The Privacy Policy explains what is sent.
+
+6. No warranty
+   To the extent the law allows, Ledge is provided "as is", without warranty of
+   any kind.
+
+7. Limit of liability
+   To the extent the law allows, ConviStudio's total liability for any claim
+   about Ledge or Ledge Pro is limited to the amount you paid for it. Nothing in
+   this agreement limits rights you have under consumer law that cannot be
+   limited.
+
+8. Ending this licence
+   This licence ends automatically if you break this agreement. You must then
+   stop using Ledge and delete it. A refunded licence key no longer unlocks Pro.
+
+9. More information
+   The Terms of Service, Privacy Policy and Refund Policy at
+   https://ledge.louischua.workers.dev also apply. Questions:
+   convistudio.dev@gmail.com
