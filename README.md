@@ -2,7 +2,7 @@
 
 **Ledge** is a sticky-notes app for Windows that keeps your notes in a slim strip on the edge of your screen. Free to use, with an optional one-time Ledge Pro upgrade.
 
-- Website: https://ledge.louischua.workers.dev
+- Website: https://ledge.convistudio.workers.dev
 - Download the latest version: [Ledge-Setup.exe](https://github.com/chuakhaiyi/Ledge-releases/releases/latest/download/Ledge-Setup.exe)
 - All versions: [Releases](https://github.com/chuakhaiyi/Ledge-releases/releases)
 

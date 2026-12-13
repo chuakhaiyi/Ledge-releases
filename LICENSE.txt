@@ -55,5 +55,5 @@ using Ledge you agree to it. If you do not agree, do not install or use Ledge.
 
 9. More information
    The Terms of Service, Privacy Policy and Refund Policy at
-   https://ledge.louischua.workers.dev also apply. Questions:
+   https://ledge.convistudio.workers.dev also apply. Questions:
    convistudio.dev@gmail.com
